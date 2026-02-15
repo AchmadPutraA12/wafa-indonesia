@@ -36,9 +36,9 @@ Berikut adalah fitur keamanan yang telah diimplementasikan dalam sistem ini:
 | ![Landing Page](/dokumentasi/landing-page-web.png) | ![Dashboard](/dokumentasi/dashboard-web.png) | ![Leads](/dokumentasi/lead-pendafataran-web.png) |
 
 ### 📱 Mobile View
-| Landing Page | Admin Sidebar | Dashboard |
+| Landing Page | Admin Dashboard | Aktivitas Log |
 | :---: | :---: | :---: |
-| ![Landing Page](/dokumentasi/landing-page-mobile.png) | ![Sidebar](/dokumentasi/dashboard-mobile.png) | ![Dashboard](/dokumentasi/aktivitas-log-mobile.png) |
+| ![Landing Page](/dokumentasi/landing-page-mobile.png) | ![Admin Dashboard](/dokumentasi/dashboard-mobile.png) | ![Aktivitas Log](/dokumentasi/aktivitas-log-mobile.png) |
 
 ## ⚙️ Cara Instalasi
 1. Clone repositori ini.
